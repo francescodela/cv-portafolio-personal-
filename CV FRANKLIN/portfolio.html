@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portafolio profesional – Tecnólogo en Desarrollo de Software." />
+  <meta name="author" content="Tu Nombre" />
+  <title>Portafolio – Tu Nombre | Dev</title>
+  <link rel="stylesheet" href="portfolio.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,400&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<!-- ============================================================
+     NAVBAR FIJA
+     ============================================================ -->
+<header class="navbar" role="banner" id="top">
+  <div class="navbar__container">
+
+    <a href="#hero" class="navbar__logo" aria-label="Inicio">
+      <span class="navbar__logo-bracket" aria-hidden="true">&lt;</span>FH<span class="navbar__logo-bracket" aria-hidden="true">/&gt;</span>
+    </a>
+
+    <nav id="main-nav" aria-label="Navegacion principal">
+      <ul class="navbar__list" role="list">
+        <li><a href="#hero"         class="navbar__link" data-section="hero">Inicio</a></li>
+        <li><a href="#about"        class="navbar__link" data-section="about">Sobre mi</a></li>
+        <li><a href="#projects"     class="navbar__link" data-section="projects">Proyectos</a></li>
+        <li><a href="#certificates" class="navbar__link" data-section="certificates">Certificados</a></li>
+        <li><a href="#skills"       class="navbar__link" data-section="skills">Habilidades</a></li>
+        <li><a href="#contact"      class="navbar__link" data-section="contact">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <div class="navbar__controls">
+      <button class="theme-toggle" id="themeToggle" aria-label="Cambiar a modo oscuro" aria-pressed="false">
+        <svg class="icon-sun" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="5"/>
+          <line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/>
+          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+          <line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/>
+          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+        </svg>
+        <svg class="icon-moon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+        </svg>
+      </button>
+
+      <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false" aria-controls="main-nav">
+        <span class="hamburger__line"></span>
+        <span class="hamburger__line"></span>
+        <span class="hamburger__line"></span>
+      </button>
+    </div>
+
+  </div>
+</header>
+
+<!-- ============================================================
+     HERO
+     ============================================================ -->
+<section class="hero" id="hero" aria-label="Presentacion">
+  <div class="hero__bg-orb hero__bg-orb--1" aria-hidden="true"></div>
+  <div class="hero__bg-orb hero__bg-orb--2" aria-hidden="true"></div>
+  <div class="hero__grid-pattern" aria-hidden="true"></div>
+
+  <div class="hero__content">
+
+    <!-- FOTO: cambia src por la ruta de tu imagen real, ej: src="img/foto.jpg" -->
+    <div class="hero__avatar-wrap reveal">
+      <img
+        src="IMG_20260302_201055.jpg"
+        alt="Foto de perfil"
+        class="hero__avatar"
+        width="200" height="200"
+        loading="eager"
+      />
+    </div>
+
+    <div class="hero__text reveal" style="--delay:.15s">
+      <p class="hero__greeting">Hola, soy</p>
+      <h1 class="hero__name">Franklin Daniel Hernández Hernández<br><span class="hero__name-accent"></span></h1>
+      <p class="hero__role">Tecnologo en Desarrollo de Software</p>
+      <p class="hero__tagline">Backend &middot; Bases de Datos &middot; Arquitectura de Software</p>
+    </div>
+
+    <div class="hero__actions reveal" style="--delay:.3s">
+      <a href="#projects" class="btn btn--primary">Ver Proyectos</a>
+      <button onclick="descargarCV()" class="btn btn--outline" id="btnDescargarCV">
+        <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+          <polyline points="7 10 12 15 17 10"/>
+          <line x1="12" y1="15" x2="12" y2="3"/>
+        </svg>
+        Descargar CV
+      </button>
+    </div>
+
+  </div>
+
+  <a href="#about" class="hero__scroll-hint" aria-label="Ir a Sobre mi">
+    <span class="hero__scroll-dot"></span>
+  </a>
+</section>
+
+<!-- ============================================================
+     SOBRE MI
+     ============================================================ -->
+<section class="section about" id="about" aria-labelledby="about-heading">
+  <div class="container">
+
+    <div class="section-header reveal">
+      <span class="section-label">Conoceme</span>
+      <h2 id="about-heading" class="section-title">Sobre Mi</h2>
+    </div>
+
+    <div class="about__grid">
+      <div class="about__text reveal" style="--delay:.1s">
+        <p>
+          Soy estudiante de <strong>Tecnologia en Desarrollo de Software</strong> en la Universidad del Valle,
+          con formacion tecnica complementaria del SENA en Analisis y Desarrollo de Software.
+          Me apasiona construir software funcional, eficiente y bien estructurado.
+        </p>
+        <p>
+          Cuento con experiencia practica en <strong>diseno de bases de datos relacionales</strong>,
+          desarrollo <strong>backend con Python y Django</strong>, interfaces de escritorio con Tkinter
+          y conceptos de redes en Packet Tracer. He participado en proyectos colaborativos donde
+          gestioné requerimientos, modelé datos y planifiqué sprints.
+        </p>
+        <p>
+          Me oriento hacia la <strong>arquitectura de software limpia</strong>, las buenas practicas
+          (SOLID, Clean Code) y las metodologias agiles. Busco constantemente aprender y contribuir
+          a equipos donde la calidad tecnica sea un valor compartido.
+        </p>
+
+        <ul class="about__facts" role="list" aria-label="Datos rapidos">
+          <li>
+            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Colombia &middot; Sevilla, Valle del cauca 
+          </li>
+          <li>
+            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+            Universidad del Valle
+          </li>
+          <li>
+            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            ES &middot; EN (B1) &middot; PT-BR (B2)
+          </li>
+        </ul>
+      </div>
+
+      <div class="about__card reveal" style="--delay:.25s">
+        <h3>Mi Enfoque</h3>
+        <ul class="about__values" role="list">
+          <li>
+            <span class="about__values-icon" aria-hidden="true">&#9881;</span>
+            <div>
+              <strong>Arquitectura limpia</strong>
+              <p>Diseno modular, separacion de responsabilidades y codigo mantenible.</p>
+            </div>
+          </li>
+          <li>
+            <span class="about__values-icon" aria-hidden="true">&#128451;</span>
+            <div>
+              <strong>Bases de datos</strong>
+              <p>Modelado relacional optimo, consultas eficientes y normalizacion.</p>
+            </div>
+          </li>
+          <li>
+            <span class="about__values-icon" aria-hidden="true">&#8635;</span>
+            <div>
+              <strong>Metodologias agiles</strong>
+              <p>Scrum y Kanban para entregar valor de forma iterativa.</p>
+            </div>
+          </li>
+          <li>
+            <span class="about__values-icon" aria-hidden="true">&#128218;</span>
+            <div>
+              <strong>Aprendizaje continuo</strong>
+              <p>Exploracion constante de tecnologias y mejores practicas.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============================================================
+     PROYECTOS
+     ============================================================ -->
+<section class="section projects" id="projects" aria-labelledby="projects-heading">
+  <div class="container">
+
+    <div class="section-header reveal">
+      <span class="section-label">Lo que construi</span>
+      <h2 id="projects-heading" class="section-title">Proyectos Destacados</h2>
+    </div>
+
+    <div class="projects__grid">
+
+      <article class="project-card reveal" style="--delay:.05s">
+        <div class="project-card__img-wrap">
+          <img src="WhatsApp Image 2026-03-02 at 10.16.40 PM.jpeg"
+               alt="Sistema de Gestion Cafetera" loading="lazy" width="600" height="340" />
+          <div class="project-card__overlay" aria-hidden="true"></div>
+        </div>
+        <div class="project-card__body">
+          <h3>Sistema de Gestion Cafetera</h3>
+          <p>Software de trazabilidad de procesos en finca cafetera. Modelado de BD, requerimientos y desarrollo del frontend.</p>
+          <div class="project-card__techs"><span>MySQL</span><span>Django</span><span>Python</span></div>
+         
+        </div>
+      </article>
+
+      <article class="project-card reveal" style="--delay:.1s">
+        <div class="project-card__img-wrap">
+          <img src="Captura de pantalla 2026-03-02 222204.png"
+               alt="Reproductor de Musica" loading="lazy" width="600" height="340" />
+          <div class="project-card__overlay" aria-hidden="true"></div>
+        </div>
+        <div class="project-card__body">
+          <h3>Reproductor de Musica</h3>
+          <p>Aplicacion de escritorio para reproduccion de audio. Responsable del diseno de la interfaz y la logica backend.</p>
+          <div class="project-card__techs"><span>Python</span><span>Tkinter</span></div>
+          <a href="https://github.com/erikgomezmc/Laboratorio2.git" class="btn btn--sm btn--ghost" target="_blank" rel="noopener noreferrer">
+            <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.38.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 3-.4c1.02 0 2.04.14 3 .4 2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+            Ver en GitHub
+          </a>
+        </div>
+      </article>
+
+      <article class="project-card reveal" style="--delay:.15s">
+        <div class="project-card__img-wrap">
+          <img src="restaurante.png"
+               alt="Sistema de Gestion de Restaurante" loading="lazy" width="600" height="340" />
+          <div class="project-card__overlay" aria-hidden="true"></div>
+        </div>
+        <div class="project-card__body">
+          <h3>Sistema de Gestion de Restaurante</h3>
+          <p>Sistema de escritorio para gestion de pedidos. Participe en backend y modulo de autenticacion para meseros.</p>
+          <div class="project-card__techs"><span>Python</span><span>Tkinter</span></div>
+          <a href="https://github.com/francescodela/proyecto-final-NODO.git" class="btn btn--sm btn--ghost" target="_blank" rel="noopener noreferrer">
+            <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.38.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 3-.4c1.02 0 2.04.14 3 .4 2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+            Ver en GitHub
+          </a>
+        </div>
+      </article>
+
+      <article class="project-card reveal" style="--delay:.2s">
+        <div class="project-card__img-wrap">
+          <img src="cafexcoop.png"
+               alt="Simulacion Cafexcoop" loading="lazy" width="600" height="340" />
+          <div class="project-card__overlay" aria-hidden="true"></div>
+        </div>
+        <div class="project-card__body">
+          <h3>Simulacion Empresa Cafexcoop</h3>
+          <p>Simulacion de infraestructura de red empresarial en Packet Tracer. Responsable del diseno de la sede Tulua.</p>
+          <div class="project-card__techs"><span>Packet Tracer</span><span>Redes</span></div>
+          
+        </div>
+      </article>
+
+      <article class="project-card reveal" style="--delay:.25s">
+        <div class="project-card__img-wrap">
+          <img src="curp.png"
+               alt="Simulacion CURP" loading="lazy" width="600" height="340" />
+          <div class="project-card__overlay" aria-hidden="true"></div>
+        </div>
+        <div class="project-card__body">
+          <h3>Simulacion CURP</h3>
+          <p>Aplicacion de escritorio que simula la generacion de claves tipo CURP procesando datos personales en un algoritmo alfanumerico.</p>
+          <div class="project-card__techs"><span>Python</span><span>Tkinter</span></div>
+          
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CERTIFICADOS
+     ============================================================ -->
+<section class="section certificates" id="certificates" aria-labelledby="cert-heading">
+  <div class="container">
+
+    <div class="section-header reveal">
+      <span class="section-label">Formacion</span>
+      <h2 id="cert-heading" class="section-title">Certificados</h2>
+    </div>
+
+    <div class="cert-grid">
+
+      <div class="cert-card reveal" style="--delay:.05s">
+        <div class="cert-card__img-wrap">
+          <img src="ingles .png"
+               alt="Certificado 1" loading="lazy" width="400" height="280" />
+          <div class="cert-card__hover-layer" aria-hidden="true"></div>
+        </div>
+        <p class="cert-card__name">ingles desde cero </p>
+        <p class="cert-card__issuer">Entidad Emisora &middot;  skilio</p>
+      </div>
+
+      <div class="cert-card reveal" style="--delay:.1s">
+        <div class="cert-card__img-wrap">
+          <img src="python desde cero.png"
+               alt="Certificado 2" loading="lazy" width="400" height="280" />
+          <div class="cert-card__hover-layer" aria-hidden="true"></div>
+        </div>
+        <p class="cert-card__name">python desde cero</p>
+        <p class="cert-card__issuer">Entidad Emisora &middot; skilio</p>
+      </div>
+
+      <div class="cert-card reveal" style="--delay:.15s">
+        <div class="cert-card__img-wrap">
+          <img src="iniciacion al desarrollo con la IA.jpeg">
+          <div class="cert-card__hover-layer" aria-hidden="true"></div>
+        </div>
+        <p class="cert-card__name">iniciacion al desarrollo con la IA</p>
+        <p class="cert-card__issuer">Entidad Emisora &middot; Big School</p>
+      </div>
+
+      <div class="cert-card reveal" style="--delay:.2s">
+        <div class="cert-card__img-wrap">
+          <img src="tec monterrey.png"
+               alt="Certificado 4" loading="lazy" width="400" height="280" />
+          <div class="cert-card__hover-layer" aria-hidden="true"></div>
+        </div>
+        <p class="cert-card__name">Programacion Basica HTML, CSS y JavaScript</p>
+        <p class="cert-card__issuer">Entidad Emisora &middot; Tecnológico de Monterrey </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     HABILIDADES
+     ============================================================ -->
+<section class="section skills" id="skills" aria-labelledby="skills-heading">
+  <div class="container">
+
+    <div class="section-header reveal">
+      <span class="section-label">Stack tecnico</span>
+      <h2 id="skills-heading" class="section-title">Habilidades</h2>
+    </div>
+
+    <div class="skills__wrapper">
+
+      <div class="skills__bars reveal" style="--delay:.1s">
+        <h3 class="skills__group-title">Lenguajes de Programacion</h3>
+
+        <div class="skill-bar">
+          <div class="skill-bar__header"><span>Python</span><span class="skill-bar__pct">75%</span></div>
+          <div class="skill-bar__track" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" aria-label="Python 75%">
+            <div class="skill-bar__fill" style="--target:75%"></div>
+          </div>
+        </div>
+
+        <div class="skill-bar">
+          <div class="skill-bar__header"><span>SQL</span><span class="skill-bar__pct">68%</span></div>
+          <div class="skill-bar__track" role="progressbar" aria-valuenow="68" aria-valuemin="0" aria-valuemax="100" aria-label="SQL 68%">
+            <div class="skill-bar__fill" style="--target:68%"></div>
+          </div>
+        </div>
+
+        <div class="skill-bar">
+          <div class="skill-bar__header"><span>HTML5 / CSS3</span><span class="skill-bar__pct">70%</span></div>
+          <div class="skill-bar__track" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100" aria-label="HTML5 CSS3 70%">
+            <div class="skill-bar__fill" style="--target:70%"></div>
+          </div>
+        </div>
+
+        <div class="skill-bar">
+          <div class="skill-bar__header"><span>JavaScript</span><span class="skill-bar__pct">65%</span></div>
+          <div class="skill-bar__track" role="progressbar" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100" aria-label="JavaScript 65%">
+            <div class="skill-bar__fill" style="--target:65%"></div>
+          </div>
+        </div>
+
+        <div class="skill-bar">
+          <div class="skill-bar__header"><span>Java</span><span class="skill-bar__pct">55%</span></div>
+          <div class="skill-bar__track" role="progressbar" aria-valuenow="55" aria-valuemin="0" aria-valuemax="100" aria-label="Java 55%">
+            <div class="skill-bar__fill" style="--target:55%"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="skills__cards reveal" style="--delay:.2s">
+        <h3 class="skills__group-title">Frameworks, BD y Herramientas</h3>
+        <div class="skill-tags" aria-label="Tecnologias adicionales">
+          <span class="skill-tag skill-tag--framework">Django</span>
+          <span class="skill-tag skill-tag--framework">JavaFX</span>
+          <span class="skill-tag skill-tag--db">MySQL</span>
+          <span class="skill-tag skill-tag--db">MariaDB</span>
+          <span class="skill-tag skill-tag--tool">Git</span>
+          <span class="skill-tag skill-tag--tool">GitHub</span>
+          <span class="skill-tag skill-tag--tool">Docker</span>
+          <span class="skill-tag skill-tag--tool">VSCode</span>
+          <span class="skill-tag skill-tag--tool">Figma</span>
+          <span class="skill-tag skill-tag--tool">Notion</span>
+          <span class="skill-tag skill-tag--tool">Trello</span>
+        </div>
+
+        <div class="skill-legend" aria-label="Leyenda">
+          <span><em class="dot dot--framework"></em> Frameworks</span>
+          <span><em class="dot dot--db"></em> Bases de datos</span>
+          <span><em class="dot dot--tool"></em> Herramientas</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CONTACTO
+     ============================================================ -->
+<section class="section contact" id="contact" aria-labelledby="contact-heading">
+  <div class="container">
+
+    <div class="section-header reveal">
+      <span class="section-label">Hablemos</span>
+      <h2 id="contact-heading" class="section-title">Contacto</h2>
+    </div>
+
+    <p class="contact__intro reveal" style="--delay:.05s">
+      ¿Tienes un proyecto, propuesta o simplemente quieres conectar? ¡Estoy disponible!
+    </p>
+
+    <div class="contact__grid">
+
+      <a href="https://mail.google.com/mail/?view=cm&to=franklindhh127@gmail.com&su=Contacto desde tu portafolio" class="contact-card reveal" style="--delay:.1s" aria-label="Enviar email a franklindhh127@gmail.com">        <div class="contact-card__icon" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+            <polyline points="22,6 12,13 2,6"/>
+          </svg>
+        </div>
+        <div class="contact-card__text">
+          <strong>Email</strong>
+          <span>franklindhh127@gmail.com</span>
+        </div>
+      </a>
+
+      <a href="https://github.com/francescodela" target="_blank" rel="noopener noreferrer" class="contact-card reveal" style="--delay:.15s" aria-label="GitHub">
+        <div class="contact-card__icon" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.38.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 3-.4c1.02 0 2.04.14 3 .4 2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/>
+          </svg>
+        </div>
+        <div class="contact-card__text">
+          <strong>GitHub</strong>
+          <span>github.com/francescodela</span>
+        </div>
+      </a>
+
+      <div class="contact-card contact-card--static reveal" style="--delay:.2s" aria-label="Ubicacion">
+        <div class="contact-card__icon" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+            <circle cx="12" cy="10" r="3"/>
+          </svg>
+        </div>
+        <div class="contact-card__text">
+          <strong>Ubicacion</strong>
+          <span>sevilla valle, Colombia</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer class="footer" role="contentinfo">
+  <div class="container footer__inner">
+    <p>
+      <span class="footer__logo" aria-hidden="true">&lt;FH/&gt;</span>
+      &copy; <span id="year"></span> Franklin Daniel Hernández Hernández. Todos los derechos reservados.
+    </p>
+    <p class="footer__made">Hecho con HTML, CSS y JS puro &middot;
+      <a href="#top" aria-label="Volver arriba">&#8593; Inicio</a>
+    </p>
+  </div>
+</footer>
+
+<!-- Script principal -->
+<script src="portfolio.js"></script>
+</body>
+</html>
